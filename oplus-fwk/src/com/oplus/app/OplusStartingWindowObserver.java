@@ -10,6 +10,10 @@ public class OplusStartingWindowObserver {
         return "";
     }
 
+    public String a(SurfaceControl sc) {
+        return "";
+    }
+
     public String b(SurfaceControl sc) {
         return "";
     }

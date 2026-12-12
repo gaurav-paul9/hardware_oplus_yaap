@@ -8,6 +8,7 @@ import android.os.Bundle;
 import android.os.Parcel;
 import android.os.RemoteException;
 import com.oplus.app.OplusAppInfo;
+import com.oplus.osense.complexscene.OplusComplexSceneObserver;
 import java.util.List;
 
 /* loaded from: classes.dex */
@@ -94,5 +95,13 @@ public class OplusActivityManager extends OplusBaseActivityManager implements IO
             data.recycle();
             reply.recycle();
         }
+    }
+
+    public boolean registerComplexSceneObserver(Bundle bundle, OplusComplexSceneObserver observer) {
+        return false;
+    }
+
+    public boolean unregisterComplexSceneObserver(Bundle bundle, OplusComplexSceneObserver observer) {
+        return false;
     }
 }
