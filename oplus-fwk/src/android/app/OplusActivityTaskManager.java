@@ -5,6 +5,7 @@ import android.content.pm.ApplicationInfo;
 import android.os.Parcel;
 import android.os.RemoteException;
 import com.oplus.app.OplusAppInfo;
+import com.oplus.app.OplusTaskInfoChangeListener;
 import java.util.ArrayList;
 import java.util.List;
 
@@ -90,7 +91,15 @@ public class OplusActivityTaskManager extends OplusBaseActivityTaskManager imple
 
     // OplusCamera FloatingWindowDetectHelper.registerZoomWindowObserver references this;
     // missing -> NoSuchMethodError (caught, disables zoom-window observe). Stub per dodge parity.
-    public boolean registerTaskInfoChangeListener(com.oplus.app.OplusTaskInfoChangeListener listener, int arg1, int arg2) {
+    public boolean registerTaskInfoChangeListener(OplusTaskInfoChangeListener listener, int arg1, int arg2) {
+        return false;
+    }
+
+    public List<OplusAppInfo> getVisibleTasks(int displayId) {
+        return null;
+    }
+
+    public boolean unregisterTaskInfoChangeListener(OplusTaskInfoChangeListener listener) {
         return false;
     }
 }
